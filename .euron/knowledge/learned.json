@@ -1,0 +1,67 @@
+{
+ "commands": {
+  "$env:PYTHONPATH=\".\"; python -m pytest -q 2>&1 | Select-Object -Last 2": {
+   "fail": 1,
+   "kind": "test",
+   "last": "2026-12-14",
+   "last_code": 0,
+   "ok": 1
+  },
+  "$env:PYTHONPATH=\".\"; python -m pytest -q 2>&1 | Select-Object -Last 3": {
+   "fail": 1,
+   "kind": "test",
+   "last": "2026-12-15",
+   "last_code": 0,
+   "ok": 2
+  },
+  "$env:PYTHONPATH=\".\"; python -m pytest test_notebook_agent.py::test_guardrail_blocks_without_calling_model -q 2>&1 | Sel\u2026": {
+   "fail": 1,
+   "kind": "test",
+   "last": "2026-12-14",
+   "last_code": 1,
+   "ok": 0
+  },
+  "$env:PYTHONPATH=\".\"; python -m pytest test_notebook_agent.py::test_guardrail_blocks_without_calling_model test_notebook\u2026": {
+   "fail": 1,
+   "kind": "test",
+   "last": "2026-12-14",
+   "last_code": 1,
+   "ok": 0
+  },
+  "$env:PYTHONPATH=\".\"; python -m pytest test_notebook_agent.py::test_memory_agent_answers_followup_and_threads_do_not_mix\u2026": {
+   "fail": 2,
+   "kind": "test",
+   "last": "2026-12-14",
+   "last_code": 1,
+   "ok": 0
+  },
+  "python -m pytest test_notebook_agent.py -q 2>&1 | Select-Object -Last 15": {
+   "fail": 1,
+   "kind": "test",
+   "last": "2026-12-14",
+   "last_code": 1,
+   "ok": 0
+  },
+  "python -m pytest test_notebook_core.py -q 2>&1 | Select-Object -Last 5": {
+   "fail": 1,
+   "kind": "test",
+   "last": "2026-12-14",
+   "last_code": 1,
+   "ok": 0
+  },
+  "python scripts/build_notebook.py; $env:PYTHONPATH=\".\"; python -m pytest -q 2>&1 | Select-Object -Last 3": {
+   "fail": 1,
+   "kind": "test",
+   "last": "2026-12-14",
+   "last_code": 1,
+   "ok": 0
+  },
+  "python scripts/build_notebook.py; python -m pytest test_notebook_core.py -q 2>&1 | Select-Object -Last 2": {
+   "fail": 0,
+   "kind": "test",
+   "last": "2026-12-14",
+   "last_code": 0,
+   "ok": 1
+  }
+ }
+}

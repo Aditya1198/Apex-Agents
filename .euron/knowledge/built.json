@@ -1,0 +1,77 @@
+{
+ ".env.example": {
+  "exists": true,
+  "first": "2026-12-14 23:28",
+  "last": "2026-12-15 13:04",
+  "tasks": [
+   "not able to push into git reslve this",
+   "@assignmentapex.txt Read this file create a code in .ipynb format for llm config"
+  ]
+ },
+ ".gitignore": {
+  "exists": true,
+  "first": "2026-12-14 23:28",
+  "last": "2026-12-14 23:28",
+  "tasks": [
+   "@assignmentapex.txt Read this file create a code in .ipynb format for llm config"
+  ]
+ },
+ "README.md": {
+  "exists": true,
+  "first": "2026-12-14 23:28",
+  "last": "2026-12-14 23:28",
+  "tasks": [
+   "@assignmentapex.txt Read this file create a code in .ipynb format for llm config"
+  ]
+ },
+ "requirements.txt": {
+  "exists": true,
+  "first": "2026-12-14 23:28",
+  "last": "2026-12-14 23:28",
+  "tasks": [
+   "@assignmentapex.txt Read this file create a code in .ipynb format for llm config"
+  ]
+ },
+ "scripts/build_notebook.py": {
+  "exists": true,
+  "first": "2026-12-14 23:28",
+  "last": "2026-12-15 12:47",
+  "tasks": [
+   "--------------------------------------------------------------------------- Modu",
+   "--------------------------------------------------------------------------- KeyE",
+   "@assignmentapex.txt Read this file create a code in .ipynb format for llm config"
+  ]
+ },
+ "scripts/inspect_hitl.py": {
+  "exists": false,
+  "first": "2026-12-14 23:28",
+  "last": "2026-12-14 23:28",
+  "tasks": [
+   "@assignmentapex.txt Read this file create a code in .ipynb format for llm config"
+  ]
+ },
+ "scripts/inspect_reject.py": {
+  "exists": false,
+  "first": "2026-12-14 23:28",
+  "last": "2026-12-14 23:28",
+  "tasks": [
+   "@assignmentapex.txt Read this file create a code in .ipynb format for llm config"
+  ]
+ },
+ "test_notebook_agent.py": {
+  "exists": true,
+  "first": "2026-12-14 23:28",
+  "last": "2026-12-14 23:28",
+  "tasks": [
+   "@assignmentapex.txt Read this file create a code in .ipynb format for llm config"
+  ]
+ },
+ "test_notebook_core.py": {
+  "exists": true,
+  "first": "2026-12-14 23:28",
+  "last": "2026-12-14 23:28",
+  "tasks": [
+   "@assignmentapex.txt Read this file create a code in .ipynb format for llm config"
+  ]
+ }
+}

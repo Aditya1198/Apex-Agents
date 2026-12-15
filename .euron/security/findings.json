@@ -1,0 +1,90 @@
+{
+ "day_zero": "2026-12-14 22:56",
+ "files": {
+  ".env": [
+   1797271989.296,
+   155
+  ],
+  ".env.example": [
+   1797320088.714,
+   150
+  ],
+  ".gitignore": [
+   1797270663.865,
+   72
+  ],
+  "README.md": [
+   1797270651.113,
+   4948
+  ],
+  "requirements.txt": [
+   1797270653.157,
+   115
+  ],
+  "scripts/build_notebook.py": [
+   1797318927.066,
+   19004
+  ],
+  "test_notebook_agent.py": [
+   1797271091.004,
+   8585
+  ],
+  "test_notebook_core.py": [
+   1797270617.535,
+   4492
+  ]
+ },
+ "findings": {},
+ "last_scan": 1797320092.373533,
+ "log": [
+  {
+   "at": "2026-12-14 22:56",
+   "files": 0,
+   "new": 0,
+   "open": "0 open",
+   "resolved": 0,
+   "what": "day zero: full scan"
+  },
+  {
+   "at": "2026-12-14 23:28",
+   "files": 7,
+   "new": 0,
+   "open": "0 open",
+   "resolved": 0,
+   "what": "after task: @assignmentapex.txt Read this file create a code in .ipynb f"
+  },
+  {
+   "at": "2026-12-14 23:45",
+   "files": 1,
+   "new": 0,
+   "open": "0 open",
+   "resolved": 0,
+   "what": "after task: ------------------------------------------------------------"
+  },
+  {
+   "at": "2026-12-15 12:44",
+   "files": 2,
+   "new": 0,
+   "open": "0 open",
+   "resolved": 0,
+   "what": "2 files changed outside Euron Code"
+  },
+  {
+   "at": "2026-12-15 12:47",
+   "files": 1,
+   "new": 0,
+   "open": "0 open",
+   "resolved": 0,
+   "what": "after task: ------------------------------------------------------------"
+  },
+  {
+   "at": "2026-12-15 13:04",
+   "files": 1,
+   "new": 0,
+   "open": "0 open",
+   "resolved": 0,
+   "what": "after task: not able to push into git reslve this"
+  }
+ ],
+ "rules": 3
+}
